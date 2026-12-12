@@ -22,5 +22,5 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src"]
+  "include": ["src", "../Typescript Exercises/Exercise 07/ProductCard.tsx", "../Typescript Exercises/Exercise 07/Welcome.tsx"]
 }
